@@ -1,0 +1,10 @@
+[
+  { "name": "💪 Sport",     "color": "#34d399", "url": "" },
+  { "name": "🎓 Education", "color": "#38bdf8", "url": "" },
+  { "name": "👨‍💻 Project",  "color": "#c084fc", "url": "" },
+  { "name": "🪩 Activity",  "color": "#f472b6", "url": "" },
+  { "name": "💰 Work",      "color": "#fbbf24", "url": "" },
+  { "name": "📆 Events",    "color": "#94a3b8", "url": "" },
+  { "name": "🥳 Birthday",  "color": "#fb7185", "url": "" },
+  { "name": "🏝️ Vacation",  "color": "#2dd4bf", "url": "" }
+]

@@ -1,0 +1,4 @@
+ACCESS_KEY="choisis-une-cle-pour-tester"
+TIMEEDIT_URL="colle-ici-ton-lien-timeedit.ics"
+# Optionnel pour tester avec tes calendriers iCloud (le contenu de feeds.json sur une seule ligne) :
+# ICLOUD_FEEDS=[{"name":"Sport","color":"#34d399","url":"webcal://..."}]

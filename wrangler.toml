@@ -1,0 +1,19 @@
+name = "mon-agenda"
+main = "src/worker.js"
+compatibility_date = "2026-11-01"
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+run_worker_first = ["/api/*", "/uni.ics"]
+
+# Stockage de ta checklist et de tes stats (étape 3 du LISEZMOI).
+[[kv_namespaces]]
+binding = "DATA"
+id = "REMPLACE_PAR_TON_ID_KV"
+
+[vars]
+TZ = "Europe/Brussels"
+
+# Le lien TimeEdit et les liens iCloud ne sont PAS ici, pour ne jamais les mettre sur GitHub :
+# ils sont envoyés comme secrets (TIMEEDIT_URL et ICLOUD_FEEDS), voir LISEZMOI.md étape 4.
